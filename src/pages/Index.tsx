@@ -55,7 +55,7 @@ const Index = () => (
     <section className="container py-12">
       <ScrollReveal>
         <h2 className="font-heading text-xl md:text-2xl font-semibold tracking-tight mb-6 text-muted-foreground">
-          Other Initiatives
+          Built to Fix
         </h2>
       </ScrollReveal>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5 items-stretch">
@@ -81,7 +81,7 @@ const Index = () => (
           quickStats="2 Weeks to Prototype | 40+ Monthly Users | Shipped"
           highlights={[
             "Identified sales bottleneck: 20-min error-prone manual quote process",
-            "Prototyped in 2 weeks, validated with sales team, shipped externally in 8 weeks total",
+            "Prototyped in 4 days, validated with sales team, shipped externally in 8 weeks total",
             "Sales rep capacity: 25 → 30 agents per person; freed ~3 hours/day per rep",
           ]}
           delay={160}

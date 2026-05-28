@@ -17,21 +17,22 @@ const Hero = () => {
         <div className="flex-1 min-w-0">
           <ScrollReveal>
             <p className="text-sm font-medium tracking-widest uppercase text-muted-foreground mb-4 font-body">
-              Product Manager · Travel-Tech
+              Product Manager
             </p>
           </ScrollReveal>
           <ScrollReveal delay={80}>
-            <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.1] text-balance mb-4">
+            <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.1] text-balance mb-3">
               Mansi Gupta
             </h1>
           </ScrollReveal>
+          <ScrollReveal delay={120}>
+            <p className="text-sm text-muted-foreground font-body tracking-wide mb-4">
+              B2B SaaS · Marketplaces · 0→1 · Travel-Tech
+            </p>
+          </ScrollReveal>
           <ScrollReveal delay={160}>
-            <p className="text-lg md:text-xl text-muted-foreground font-body max-w-lg mb-2 text-pretty">
-              3 years owning 0→1 in travel-tech. Scaled{" "}
-              <span className="text-foreground font-medium">Activitybeds</span>{" "}
-              to $10K MRR (B2B SaaS). Built and launched{" "}
-              <span className="text-foreground font-medium">TomatoTrails</span>{" "}
-              — a dual-revenue B2C marketplace + B2B API platform — end-to-end.
+            <p className="text-base md:text-lg text-muted-foreground font-body max-w-lg mb-2 text-pretty">
+              3 years of full ownership — discovery, build, GTM, and growth — across two products, zero hand-holding.
             </p>
           </ScrollReveal>
           <ScrollReveal delay={220}>

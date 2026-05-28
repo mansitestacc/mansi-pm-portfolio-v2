@@ -1,38 +1,27 @@
-import { Linkedin, Mail, Phone } from "lucide-react";
+import { useState } from "react";
+import ContactModal from "./ContactModal";
 
-const Footer = () => (
-  <footer className="container py-12 border-t border-border">
-    <div className="flex flex-col items-center gap-4">
-      <div className="flex items-center gap-5">
-        <a
-          href="https://www.linkedin.com/in/mansi--gupta"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-flex items-center justify-center w-9 h-9 rounded-full text-muted-foreground transition-colors duration-200 hover:text-primary active:scale-95"
-          aria-label="LinkedIn"
-        >
-          <Linkedin size={18} />
-        </a>
-        <a
-          href="mailto:mansig317@gmail.com"
-          className="inline-flex items-center justify-center w-9 h-9 rounded-full text-muted-foreground transition-colors duration-200 hover:text-primary active:scale-95"
-          aria-label="Email"
-        >
-          <Mail size={18} />
-        </a>
-        <a
-          href="tel:+918920341387"
-          className="inline-flex items-center justify-center w-9 h-9 rounded-full text-muted-foreground transition-colors duration-200 hover:text-primary active:scale-95"
-          aria-label="Phone"
-        >
-          <Phone size={18} />
-        </a>
-      </div>
-      <p className="text-xs text-muted-foreground font-body">
-        Built with React + Vite. Deployed on Vercel.
-      </p>
-    </div>
-  </footer>
-);
+const Footer = () => {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <>
+      <footer className="container py-12 border-t border-border">
+        <div className="flex flex-col items-center gap-4">
+          <button
+            onClick={() => setOpen(true)}
+            className="inline-flex items-center justify-center px-5 py-2 rounded-full bg-warm-surface text-foreground text-sm font-medium transition-all duration-200 hover:bg-primary hover:text-primary-foreground active:scale-95 font-body"
+          >
+            Open to opportunities
+          </button>
+<p className="text-xs text-muted-foreground font-body">
+            Built with React + Vite. Deployed on Vercel.
+          </p>
+        </div>
+      </footer>
+      <ContactModal open={open} onClose={() => setOpen(false)} />
+    </>
+  );
+};
 
 export default Footer;

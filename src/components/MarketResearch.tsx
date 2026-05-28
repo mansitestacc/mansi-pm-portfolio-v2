@@ -131,7 +131,7 @@ const MarketResearch = () => {
             {/* CTA below photo */}
             <div className="flex items-center gap-3">
               <a
-                href="https://docs.google.com/spreadsheets/YOUR_SHEET_ID"
+                href="https://docs.google.com/spreadsheets/d/1bK3HXv6vG8rQNwaQMsPFn_09RxHCfnT4SwpWk8tK0FA/edit?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-accent text-white text-xs font-medium px-4 py-2.5 rounded-lg hover:bg-accent/90 transition-colors font-body whitespace-nowrap"

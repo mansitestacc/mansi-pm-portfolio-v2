@@ -11,65 +11,68 @@ const AboutSection = () => (
         </div>
       </ScrollReveal>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-16">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16">
 
         {/* Left */}
         <div>
           <ScrollReveal>
             <h2 className="font-heading text-3xl md:text-4xl font-semibold tracking-tight leading-snug mb-8">
-              Mansi Gupta.<br />
-              <span className="text-accent">PM who builds products</span><br />
-              people pay for.
+              I didn't learn PM.<br />
+              <span className="text-accent italic">I lived it.</span>
             </h2>
           </ScrollReveal>
 
-          <div className="flex flex-col">
-            {[
-              {
-                label: "Ownership",
-                text: "Joined as intern. Promoted to PM in 6 months. Report directly to CEO. Running two products end-to-end.",
-              },
-              {
-                label: "Ambition",
-                text: "I want to build my own company one day. Until then, I treat every product like it's mine — because it is.",
-              },
-              {
-                label: "Strategic thinking",
-                text: "Analyzed 200+ companies before building anything. Shelved my own startup idea when data said don't. Applied every finding to Activitybeds.",
-              },
-              {
-                label: "Team leadership",
-                text: "Led designers, developers, and interns across a 7-month build. Ran cross-functional sprints. Closed supplier deals in Bali in person.",
-              },
-            ].map((t, idx) => (
-              <ScrollReveal key={t.label} delay={80 + idx * 60}>
-                <div className={`py-4 flex gap-6 items-baseline ${idx === 0 ? "border-t border-border" : ""} border-b border-border`}>
-                  <p className="text-xs font-medium text-accent uppercase tracking-wide font-body min-w-[130px] shrink-0">{t.label}</p>
-                  <p className="text-sm text-muted-foreground font-body leading-relaxed">{t.text}</p>
-                </div>
-              </ScrollReveal>
-            ))}
-          </div>
-        </div>
+          <ScrollReveal delay={80}>
+            <p className="text-sm text-muted-foreground font-body leading-relaxed mb-6">
+              MBA in Operations — then joined <strong className="text-foreground font-medium">Activitybeds in July 2022</strong> as an intern. 4 years in, I'm running two products end-to-end with full accountability — strategy, decisions, execution, all of it, directly under the CEO. Startups are where I belong. If you're building something from scratch and need someone who'll own it like it's theirs — I'm your person.
+            </p>
+          </ScrollReveal>
 
-        {/* Right */}
-        <div className="flex flex-col justify-between">
-          <ScrollReveal delay={200}>
-            <div>
-              <p className="text-xs font-medium tracking-widest uppercase text-muted-foreground mb-3 font-body">Looking for</p>
-              <p className="text-sm text-muted-foreground font-body leading-relaxed">
-                Roles where{" "}
-                <strong className="text-foreground font-medium">founding instinct and systematic frameworks</strong>{" "}
-                both matter. Scaling from seed to Series B/C. Multiple hats, real ownership, experienced team around me.
+          <ScrollReveal delay={160}>
+            <div className="border-l-2 border-accent pl-4 py-1">
+              <p className="text-sm text-muted-foreground font-body leading-relaxed italic">
+                I want to work where ownership is real, the problem is hard, and the team moves fast. I've done it — I'm looking to do it again, at scale.
               </p>
             </div>
           </ScrollReveal>
+        </div>
 
-          <ScrollReveal delay={280}>
-            <div className="border-l-2 border-accent pl-4 py-1 mt-10">
-              <p className="text-sm text-muted-foreground font-body leading-relaxed italic">
-                I don't just build products. I build products that customers pay for and use every month.
-              </p>
+        {/* Right */}
+        <div className="flex flex-col justify-start">
+          <ScrollReveal delay={200}>
+            <div>
+              <p className="text-xs font-medium tracking-widest uppercase text-accent mb-3 font-body">What drives me</p>
+              <div className="flex flex-col">
+                {[
+                  {
+                    label: "CEO-proximate",
+                    text: "Reported directly to CEO. Full accountability from day one — strategy, decisions, execution.",
+                  },
+                  {
+                    label: "Research-first",
+                    text: "Analyzed 200+ companies before building anything. Shelved my own startup idea when data said don't.",
+                  },
+                  {
+                    label: "Team lead",
+                    text: "Led cross-functional teams — designer, dev, 2 interns — across a 7-month 0→1 build.",
+                  },
+                  {
+                    label: "Operator instinct",
+                    text: "Lived through manual chaos for 6 months before building the solution. Automation designed from inside the problem.",
+                  },
+                  {
+                    label: "Full ownership",
+                    text: "PRD, design, supply ops, GTM, and growth — all solo. I don't hand off and disappear.",
+                  },
+                ].map((item, idx) => (
+                  <ScrollReveal key={item.label} delay={240 + idx * 60}>
+                    <div className={`py-3 flex gap-3 items-baseline border-b border-border ${idx === 0 ? "border-t" : ""}`}>
+                      <p className="text-xs font-medium text-accent uppercase tracking-wide font-body min-w-[110px] shrink-0">{item.label}</p>
+                      <p className="text-xs text-muted-foreground font-body leading-relaxed">{item.text}</p>
+                    </div>
+                  </ScrollReveal>
+                ))}
+              </div>
             </div>
           </ScrollReveal>
         </div>
