@@ -25,10 +25,10 @@ const Index = () => (
           tags="B2B SaaS • Marketplace • 0→1"
           quickStats="$10K MRR | 18.75% Profit Increase | 120+ Agents | 75% Retention"
           highlights={[
-            "0→$10K MRR in 6-8 months — first B2B inline pricing platform in India-outbound travel",
-            "Supplier cost optimization: 10.9% procurement cost reduction, margin improved 15%→20%",
-            "Offline GTM at SATTE: 500 agents engaged → 50 paying customers (10% B2B conversion)",
-            "Support automation: freed ₹30K/month headcount, eliminated manual WhatsApp group chaos",
+            "0→$10K MRR in 6-8 months — first B2B inline pricing platform in India",
+            "Supply cost optimization: 10.9% procurement cost reduction, margin improved by 5%",
+            "Offline GTM: 500 agents engaged → 50 paying customers (10% B2B conversion)",
+            "Support automation: freed ₹30K/month headcount",
           ]}
           featured
           delay={80}
@@ -41,10 +41,10 @@ const Index = () => (
           tags="B2C Marketplace • B2B SaaS • API-first • 0→1"
           quickStats="250+ Products | 5 B2B Prospects | Launched | 0→1"
           highlights={[
-            "End-to-end ownership: 100-page PRD, 4 personas, 15+ design iterations, 4-month build",
+            "End-to-end ownership: Managed 100-page PRD, 4 personas, and 15+ design iterations.",
             "API-first architecture: single supply layer serving B2C consumers and B2B white-label clients",
             "Pre-launch B2B GTM: 100+ companies cold-outreached → 5 warm API integration prospects",
-            "Supply operations: personally curated and verified 250+ products across destinations",
+            "Nascent stage roll-out — core infrastructure complete, launch Q2 2026",
           ]}
           featured
           delay={160}

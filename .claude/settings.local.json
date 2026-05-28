@@ -1,7 +1,16 @@
 {
   "permissions": {
     "allow": [
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "Bash(git branch *)",
+      "Bash(git push *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5174/)",
+      "Bash(npx --yes playwright install chromium --with-deps)",
+      "Bash(node -e ' *)",
+      "Read(//c/Users/Admin/AppData/Local/Temp/**)",
+      "Bash(git commit -m ' *)"
     ]
   }
 }
