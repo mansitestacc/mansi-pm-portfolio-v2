@@ -23,11 +23,11 @@ const Index = () => (
           title="Activitybeds B2B Platform"
           subtitle="Disrupting Package-Based Travel Booking with Inline Pricing"
           tags="B2B SaaS • Marketplace • 0→1"
-          quickStats="$10K MRR | 18.75% Profit Increase | 120+ Agents | 75% Retention"
+          quickStats="$10-12K GTV | +6.5pp Margin | 120+ Agents | 50+ Paying Customers"
           highlights={[
-            "0→$10K MRR in 6-8 months — first B2B inline pricing platform in India",
-            "Supply cost optimization: 10.9% procurement cost reduction, margin improved by 5%",
-            "Offline GTM: 500 agents engaged → 50 paying customers (10% B2B conversion)",
+            "0→$10-12K GTV in 6 months — first B2B inline pricing platform in India",
+            "Supply cost optimization: margin improved 16.7% → 23.2% via supplier renegotiation, same selling price for agents",
+            "Offline GTM: 500 SATTE contacts → 50 paying customers (10% conversion) via a quarter of rigorous follow-up",
             "Support automation: freed ₹30K/month headcount",
           ]}
           featured
@@ -44,7 +44,7 @@ const Index = () => (
             "End-to-end ownership: Managed 100-page PRD, 4 personas, and 15+ design iterations.",
             "API-first architecture: single supply layer serving B2C consumers and B2B white-label clients",
             "Pre-launch B2B GTM: 100+ companies cold-outreached → 5 warm API integration prospects",
-            "Nascent stage roll-out — core infrastructure complete, launch Q2 2026",
+            "Launched — now in go-to-market phase, setting up marketing channels and tooling",
           ]}
           featured
           delay={160}
@@ -78,7 +78,7 @@ const Index = () => (
           emoji="📋"
           title="Quote Builder Tool"
           subtitle="Prototype → Shipped: 20 min → 5 min, Zero Errors"
-          quickStats="2 Weeks to Prototype | 40+ Monthly Users | Shipped"
+          quickStats="4 Days to Prototype | 40+ Monthly Users | Shipped"
           highlights={[
             "Identified sales bottleneck: 20-min error-prone manual quote process",
             "Prototyped in 4 days, validated with sales team, shipped externally in 8 weeks total",

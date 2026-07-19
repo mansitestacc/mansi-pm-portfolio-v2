@@ -35,9 +35,9 @@ const Activitybeds = () => (
         </p>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-0">
           {[
-            { val: "$10K", label: "MRR", sub: "in 8 months post-launch" },
-            { val: "18.75%", label: "Profit increase", sub: "via supplier cost optimization" },
-            { val: "75%", label: "MoM retention", sub: "avg. over 12 months" },
+            { val: "$10-12K", label: "GTV", sub: "in 6 months post-launch" },
+            { val: "+6.5pp", label: "Margin improvement", sub: "16.7% → 23.2%, via supplier renegotiation" },
+            { val: "50+", label: "Paying customers", sub: "converted from 500 SATTE contacts, one quarter of follow-up" },
             { val: "$400", label: "AOV", sub: "average order value per booking" },
           ].map((m, i) => (
             <div key={m.label} className={`${i > 0 ? "md:pl-10 md:border-l md:border-border" : ""}`}>
@@ -55,8 +55,8 @@ const Activitybeds = () => (
         </p>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-0">
           {[
-            { val: "120+", label: "Agents onboarded", sub: "30 monthly active" },
-            { val: "10.9%", label: "Procurement cost ↓", sub: "via supplier framework" },
+            { val: "120+", label: "Agents onboarded", sub: "~30 active monthly, on a rolling 3-month engagement window" },
+            { val: "7.8%", label: "Procurement cost ↓", sub: "via supplier framework" },
             { val: "4", label: "Destinations", sub: "Bali · KL · Langkawi · Dubai" },
             { val: "₹30K", label: "Monthly savings", sub: "headcount freed via automation" },
           ].map((m, i) => (
@@ -134,7 +134,7 @@ const Activitybeds = () => (
                 title: "Product build & supply acquisition",
                 items: [
                   "Full PRD: functional requirements, acceptance criteria, user stories and edge cases — 3 user types",
-                  <span>Simultaneous supply acquisition + contract negotiations — <strong className="text-foreground font-medium">15–20% better margins than incumbents</strong></span>,
+                  <span>Simultaneous supply acquisition + contract negotiations — <strong className="text-foreground font-medium">secured better margins than incumbent DMCs offered</strong></span>,
                   "Owned DB schema for dual-sided marketplace and multi-currency transaction logic",
                 ],
               },
@@ -143,7 +143,7 @@ const Activitybeds = () => (
                 title: "Launch & GTM (Jan 2023)",
                 items: [
                   "Geo-targeted North Delhi — physical office presence was critical B2B trust signal",
-                  <span>SATTE: <strong className="text-foreground font-medium">500 agents → 50 paying customers (10% B2B conversion)</strong></span>,
+                  <span>SATTE: <strong className="text-foreground font-medium">500 contacts → 50 paying customers (10% conversion)</strong> via a quarter of rigorous follow-up</span>,
                   "Repositioned GTM: 'cheapest prices' → 'best margins for agents' — narrative shift, not just product",
                 ],
               },
@@ -151,8 +151,8 @@ const Activitybeds = () => (
                 num: "Phase 4",
                 title: "Growth & scaling",
                 items: [
-                  "0 → $10K MRR in 6–8 months | 4 destinations | 10+ Bali suppliers onboarded",
-                  "75% MoM retention via feedback loops and supply-side quality control",
+                  "0 → $10-12K GTV in 6 months | 4 destinations | 10+ Bali suppliers onboarded",
+                  "Strong repeat bookings via feedback loops and supply-side quality control",
                   <span>WhatsApp automation → ₹30K/month freed, response time <strong className="text-foreground font-medium">10 min → &lt;2 min</strong></span>,
                 ],
               },
@@ -184,18 +184,14 @@ const Activitybeds = () => (
             <div className="pl-0 md:pl-4">
               <p className="text-xs font-medium text-accent uppercase tracking-wide mb-4 md:mb-6 font-body">💰 Supplier cost optimization</p>
 
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6 mb-6 md:mb-8 pb-6 md:pb-8 border-b border-accent/20">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 mb-6 md:mb-8 pb-6 md:pb-8 border-b border-accent/20">
                 <div>
-                  <p className="font-heading text-2xl md:text-3xl font-semibold text-accent tabular-nums">10.9%</p>
+                  <p className="font-heading text-2xl md:text-3xl font-semibold text-accent tabular-nums">7.8%</p>
                   <p className="text-xs font-medium text-foreground mt-1 font-body">Procurement cost reduction</p>
                 </div>
                 <div>
-                  <p className="font-heading text-2xl md:text-3xl font-semibold text-accent tabular-nums">15%–20%</p>
-                  <p className="text-xs font-medium text-foreground mt-1 font-body">Net margin improvement</p>
-                </div>
-                <div>
-                  <p className="font-heading text-2xl md:text-3xl font-semibold text-accent tabular-nums">18.75%</p>
-                  <p className="text-xs font-medium text-foreground mt-1 font-body">Increase in profitability</p>
+                  <p className="font-heading text-2xl md:text-3xl font-semibold text-accent tabular-nums">16.7% → 23.2%</p>
+                  <p className="text-xs font-medium text-foreground mt-1 font-body">Margin improvement</p>
                 </div>
               </div>
 

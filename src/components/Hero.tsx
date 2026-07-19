@@ -3,10 +3,9 @@ import mansiImg from "@/assets/mansi-profile.jpg";
 import ScrollReveal from "./ScrollReveal";
 
 const metrics = [
-  { value: "$10K", label: "MRR", sub: "in 8 months post-launch" },
-  { value: "75%", label: "MoM Retention", sub: "avg. over 12 months" },
-  { value: "18.75%", label: "Profit Increase", sub: "via supplier cost optimization" },
-  { value: "50+", label: "Paying Customers", sub: "10% conversion from 500 SATTE leads" },
+  { value: "$10-12K", label: "GTV", sub: "in 6 months post-launch" },
+  { value: "+6.5pp", label: "Margin Improvement", sub: "16.7% → 23.2%, via supplier renegotiation" },
+  { value: "50+", label: "Paying Customers", sub: "converted from 500 SATTE contacts over one quarter of follow-up" },
   { value: "$400", label: "AOV", sub: "average order value per booking" },
 ];
 
@@ -63,7 +62,7 @@ const Hero = () => {
         </ScrollReveal>
       </div>
 
-      <div className="grid grid-cols-2 md:grid-cols-5 gap-4 mt-14">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-14">
         {metrics.map((m, i) => (
           <ScrollReveal key={m.label} delay={300 + i * 80}>
             <div className="rounded-xl bg-warm-surface p-5 text-center transition-shadow duration-200 hover:shadow-md hover:shadow-foreground/5 h-full flex flex-col items-center justify-center gap-1">
